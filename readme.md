@@ -48,6 +48,15 @@ You can also filter the list by typing a search query. The list will update in r
 
 Once you have selected the desired files and folders, press Enter. The CLI will format the selected items into a structure that Claude can understand and automatically copy the output to your clipboard.
 
+To check which version you have installed, or to see a short summary of the keys, run:
+
+```bash
+aiformat --version
+aiformat --help
+```
+
+Both print their output and exit without opening the file picker or clearing your terminal.
+
 ## Example
 
 ```bash

@@ -19,9 +19,6 @@ const generateId = (itemPath: string): string => {
 	return itemPath;
 };
 
-// Clear console
-process.stdout.write('\x1Bc');
-
 const App: FC = () => {
 	const [excludedFolders] = useState<string[]>(['node_modules', '.git', 'dist', 'build', 'coverage', 'public']);
 	const [currentItemId, setCurrentItemId] = useState<string | null>(null);
