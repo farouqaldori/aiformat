@@ -2,18 +2,18 @@
 
 https://github.com/farouqaldori/aiformat/assets/16778033/2dd13fc7-5859-4169-893a-4bfe99bd8f0a
 
-aiformat is a simple tool you can use from the command line. It helps you select files and folders and change them into a format that AI assistants like Claude can understand. 
+aiformat is a simple command-line tool. It helps you select files and folders and convert them into a format that AI assistants like Claude can understand.
 
-This way, you can share code snippets and project structures faster and easier directly from the console, without having to copy and paste them manually.
+This way, you can share code snippets and project structures quickly and easily, straight from the terminal, without copying and pasting them by hand.
 
-This cli tool is built using [Ink](https://github.com/vadimdemedes/ink).
+This CLI tool is built with [Ink](https://github.com/vadimdemedes/ink).
 
 ## Updates
-### **Mar 18 2024:**  Folder navigation support
-* Added searching inside deeply nested files.
+### **Mar 18, 2024:** Folder navigation support
+* Added search for files in deeply nested folders.
 * Added the ability to expand/collapse folders with the `Tab` key.
 * Added emojis to differentiate between folders (🗂️) and files (📄).
-* Full code re-write, including ID based navigation.
+* Full code rewrite, including ID-based navigation.
 
 ## Features
 
@@ -24,11 +24,9 @@ This cli tool is built using [Ink](https://github.com/vadimdemedes/ink).
 - Convert selected files and folders into a format compatible with Claude
 - Automatically copy the formatted output to the clipboard
 
-
 ## Install
 
 To install aiformat, make sure you have Node.js installed on your system. Then, run the following command:
-
 
 ```bash
 $ npm install --global aiformat
@@ -44,7 +42,7 @@ aiformat
 
 The CLI will display a list of files and folders in the current directory. You can navigate through the list using the up and down arrow keys. To select or deselect an item, use the left or right arrow keys.
 
-You can also filter the list by typing a search query. The list will update in real-time as you type.
+You can also filter the list by typing a search query. The list updates in real time as you type.
 
 Once you have selected the desired files and folders, press Enter. The CLI will format the selected items into a structure that Claude can understand and automatically copy the output to your clipboard.
 
@@ -59,7 +57,7 @@ $ aiformat
 
 Navigate through the list, select the desired files and folders, and press Enter. The formatted output will be copied to your clipboard, ready to be pasted into your conversation with your AI assistant.
 
-The output is optimized for usage with Claude, by wrapping files with XML tags. 
+The output is optimized for Claude: each file is wrapped in XML tags.
 
 Example prompt:
 
@@ -130,7 +128,6 @@ To start developing aiformat locally, follow these steps:
    ```
 
 6. Now you can use the `aiformat` command globally to test your local changes.
-
 
 ## Contributing
 
